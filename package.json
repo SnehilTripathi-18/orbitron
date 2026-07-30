@@ -1,0 +1,34 @@
+{
+  "name": "space-hack",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:turbo": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "@chakra-ui/icons": "^2.0.12",
+    "@chakra-ui/react": "^2.4.1",
+    "@emotion/react": "^11.10.5",
+    "@emotion/styled": "^11.10.5",
+    "@fontsource/montserrat": "^4.5.13",
+    "@fontsource/poppins": "^4.5.10",
+    "framer-motion": "^11.18.2",
+    "globe.gl": "^2.26.9",
+    "next": "^15.5.22",
+    "react": "^19.2.8",
+    "react-countup": "^6.3.2",
+    "react-dom": "^19.2.8",
+    "react-globe.gl": "^2.22.7"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.22"
+  }
+}
